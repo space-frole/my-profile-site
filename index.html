@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나만의 프로필</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#f8f7f4] text-gray-800" style="scroll-behavior: smooth;">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 nav-bar bg-white/80 backdrop-blur-md">
+        <div class="w-full px-10 py-4 flex items-center justify-between">
+            <div class="text-3xl font-bold bg-gradient-to-r from-[#e8714a] to-orange-400 bg-clip-text text-transparent">
+                My Profile
+            </div>
+            <div class="hidden md:flex gap-8 items-center text-lg">
+                <a href="#about" class="nav-link hover:text-[#e8714a] transition">소개</a>
+                <a href="#skills" class="nav-link hover:text-[#e8714a] transition">기술스택</a>
+                <a href="#projects" class="nav-link hover:text-[#e8714a] transition">프로젝트</a>
+                <a href="#contact" class="nav-link hover:text-[#e8714a] transition">연락처</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden mobile-menu-btn text-2xl text-gray-600" id="mobileMenuBtn">☰</button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden mobile-menu bg-white px-6 py-4 flex flex-col gap-4 shadow-lg" id="mobileMenu">
+            <a href="#about" class="nav-link hover:text-[#e8714a] transition">소개</a>
+            <a href="#skills" class="nav-link hover:text-[#e8714a] transition">기술스택</a>
+            <a href="#projects" class="nav-link hover:text-[#e8714a] transition">프로젝트</a>
+            <a href="#contact" class="nav-link hover:text-[#e8714a] transition">연락처</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-32 pb-20 px-6 bg-[#f8f7f4] min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <div class="mb-6">
+                <div class="w-32 h-32 mx-auto mb-8 rounded-full bg-gradient-to-r from-[#e8714a] to-orange-300 p-1">
+                    <div class="w-full h-full rounded-full bg-[#f8f7f4] flex items-center justify-center text-5xl">
+                        👨‍💻
+                    </div>
+                </div>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">
+                <span class="bg-gradient-to-r from-[#e8714a] to-orange-400 bg-clip-text text-transparent">
+                    안녕하세요
+                </span>
+            </h1>
+            <h2 class="text-3xl md:text-5xl font-bold text-gray-800 mb-6">
+                저는 <span id="typing" class="text-[#e8714a]"></span><span class="typing-cursor">|</span>
+            </h2>
+            <p class="text-lg md:text-xl text-gray-500 mb-8 max-w-2xl mx-auto leading-relaxed">
+                현대적인 웹 기술을 사용하여 아름답고 사용자 친화적인 웹사이트를 만드는 데 열정적입니다.<br>
+                항상 새로운 기술을 배우고 성장하려고 노력합니다.
+            </p>
+            <div class="flex gap-6 justify-center flex-wrap">
+                <a href="#projects" class="px-8 py-3 bg-gradient-to-r from-[#e8714a] to-orange-400 text-white rounded-lg font-bold hover:from-orange-500 hover:to-orange-500 transform hover:-translate-y-1 transition duration-300 shadow-md">
+                    포트폴리오 보기
+                </a>
+                <a href="#contact" class="px-8 py-3 border-2 border-[#e8714a] text-[#e8714a] rounded-lg font-bold hover:bg-[#e8714a] hover:text-white transition duration-300">
+                    연락하기
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-[#e8714a]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-white scroll-fade-in">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">
+                <span class="bg-gradient-to-r from-[#e8714a] to-orange-400 bg-clip-text text-transparent">
+                    About Me
+                </span>
+            </h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-bold text-gray-800">프론트엔드 개발자</h3>
+                    <p class="text-gray-500 leading-relaxed">
+                        저는 웹 개발에 대한 깊은 열정을 가진 프론트엔드 개발자입니다.
+                        사용자 중심의 디자인과 깨끗한 코드를 중시하며, 다양한 프로젝트를 통해 계속 성장하고 있습니다.
+                    </p>
+                    <p class="text-gray-500 leading-relaxed">
+                        모던한 기술스택과 베스트 프랙티스를 따르며 프로젝트를 진행하고 있습니다.
+                    </p>
+                </div>
+                <div class="bg-[#f8f7f4] p-8 rounded-2xl shadow-sm border border-stone-100">
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        기술을 통해 더 나은 사용자 경험을 만들고,<br>
+                        지속적인 학습을 통해 전문성을 높이는 것이 제 목표입니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6 bg-[#f8f7f4] scroll-fade-in">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-16 text-center">
+                <span class="bg-gradient-to-r from-[#e8714a] to-orange-400 bg-clip-text text-transparent">
+                    기술 스택
+                </span>
+            </h2>
+            <div class="flex items-center justify-center flex-wrap gap-4 md:gap-0">
+                <!-- HTML -->
+                <div class="skill-circle">
+                    <div class="text-3xl">📄</div>
+                    <p class="font-bold text-[#e8714a] text-sm mt-2">HTML5</p>
+                    <p class="text-xs text-gray-400">Markup</p>
+                </div>
+                <div class="skill-connector hidden md:block"></div>
+                <!-- CSS -->
+                <div class="skill-circle">
+                    <div class="text-3xl">🎨</div>
+                    <p class="font-bold text-[#e8714a] text-sm mt-2">CSS3</p>
+                    <p class="text-xs text-gray-400">Styling</p>
+                </div>
+                <div class="skill-connector hidden md:block"></div>
+                <!-- JavaScript -->
+                <div class="skill-circle">
+                    <div class="text-3xl">⚡</div>
+                    <p class="font-bold text-[#e8714a] text-sm mt-2">JavaScript</p>
+                    <p class="text-xs text-gray-400">Interaction</p>
+                </div>
+                <div class="skill-connector hidden md:block"></div>
+                <!-- Tailwind -->
+                <div class="skill-circle">
+                    <div class="text-3xl">🌊</div>
+                    <p class="font-bold text-[#e8714a] text-sm mt-2">Tailwind CSS</p>
+                    <p class="text-xs text-gray-400">Utility</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6 bg-white scroll-fade-in">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">
+                <span class="bg-gradient-to-r from-[#e8714a] to-orange-400 bg-clip-text text-transparent">
+                    프로젝트
+                </span>
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card rounded-2xl overflow-hidden border border-stone-100">
+                    <div class="card-header bg-gradient-to-r from-[#e8714a] to-orange-300 h-40"></div>
+                    <div class="bg-white p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">포트폴리오 웹사이트</h3>
+                        <p class="text-gray-500 mb-4 text-sm">
+                            HTML, CSS, JavaScript를 활용한 반응형 개인 포트폴리오 웹사이트
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-orange-50 text-[#e8714a] border border-orange-100 px-3 py-1 rounded-full">HTML5</span>
+                            <span class="text-xs bg-orange-50 text-[#e8714a] border border-orange-100 px-3 py-1 rounded-full">CSS3</span>
+                            <span class="text-xs bg-orange-50 text-[#e8714a] border border-orange-100 px-3 py-1 rounded-full">JavaScript</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="flex-1 text-center py-2 bg-[#e8714a] hover:bg-orange-500 text-white rounded-lg text-sm font-bold transition">
+                                GitHub
+                            </a>
+                            <a href="#" class="flex-1 text-center py-2 border border-[#e8714a] text-[#e8714a] hover:bg-[#e8714a] hover:text-white rounded-lg text-sm font-bold transition">
+                                Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card rounded-2xl overflow-hidden border border-stone-100">
+                    <div class="card-header bg-gradient-to-r from-orange-300 to-amber-300 h-40"></div>
+                    <div class="bg-white p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Todo 애플리케이션</h3>
+                        <p class="text-gray-500 mb-4 text-sm">
+                            로컬스토리지를 활용한 할일 관리 애플리케이션
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-orange-50 text-[#e8714a] border border-orange-100 px-3 py-1 rounded-full">HTML5</span>
+                            <span class="text-xs bg-orange-50 text-[#e8714a] border border-orange-100 px-3 py-1 rounded-full">CSS3</span>
+                            <span class="text-xs bg-orange-50 text-[#e8714a] border border-orange-100 px-3 py-1 rounded-full">JavaScript</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="flex-1 text-center py-2 bg-[#e8714a] hover:bg-orange-500 text-white rounded-lg text-sm font-bold transition">
+                                GitHub
+                            </a>
+                            <a href="#" class="flex-1 text-center py-2 border border-[#e8714a] text-[#e8714a] hover:bg-[#e8714a] hover:text-white rounded-lg text-sm font-bold transition">
+                                Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card rounded-2xl overflow-hidden border border-stone-100">
+                    <div class="card-header bg-gradient-to-r from-amber-300 to-yellow-300 h-40"></div>
+                    <div class="bg-white p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">날씨 조회 앱</h3>
+                        <p class="text-gray-500 mb-4 text-sm">
+                            API를 활용한 실시간 날씨 정보 조회 애플리케이션
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-orange-50 text-[#e8714a] border border-orange-100 px-3 py-1 rounded-full">HTML5</span>
+                            <span class="text-xs bg-orange-50 text-[#e8714a] border border-orange-100 px-3 py-1 rounded-full">CSS3</span>
+                            <span class="text-xs bg-orange-50 text-[#e8714a] border border-orange-100 px-3 py-1 rounded-full">API</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="flex-1 text-center py-2 bg-[#e8714a] hover:bg-orange-500 text-white rounded-lg text-sm font-bold transition">
+                                GitHub
+                            </a>
+                            <a href="#" class="flex-1 text-center py-2 border border-[#e8714a] text-[#e8714a] hover:bg-[#e8714a] hover:text-white rounded-lg text-sm font-bold transition">
+                                Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-[#f8f7f4] scroll-fade-in">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-12">
+                <span class="bg-gradient-to-r from-[#e8714a] to-orange-400 bg-clip-text text-transparent">
+                    연락하기
+                </span>
+            </h2>
+            <p class="text-gray-500 mb-12 text-lg max-w-2xl mx-auto">
+                프로젝트 제안, 협업 기회, 또는 단순한 인사라도 언제든지 연락주세요!
+            </p>
+            <div class="flex gap-10 justify-center flex-wrap mb-12">
+                <a href="mailto:ischoi@gabia.com" class="flex items-center gap-3 px-8 py-3 bg-[#e8714a] text-white rounded-lg hover:bg-orange-500 transition font-bold shadow-sm">
+                    <span>📧</span> 이메일
+                </a>
+                <a href="https://github.com" target="_blank" class="flex items-center gap-3 px-8 py-3 bg-white border border-stone-200 text-gray-700 rounded-lg hover:border-[#e8714a] hover:text-[#e8714a] transition font-bold shadow-sm">
+                    <span>🔗</span> GitHub
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="flex items-center gap-3 px-8 py-3 bg-white border border-stone-200 text-gray-700 rounded-lg hover:border-[#e8714a] hover:text-[#e8714a] transition font-bold shadow-sm">
+                    <span>💼</span> LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 px-6 bg-stone-100 border-t border-stone-200">
+        <div class="max-w-6xl mx-auto text-center text-gray-400 text-sm">
+            <p>© 2025 My Profile. Made with ❤️ using HTML, CSS, and JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
